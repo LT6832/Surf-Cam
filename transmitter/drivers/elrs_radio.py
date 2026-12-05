@@ -5,7 +5,7 @@ import serial
 from drivers.rate_controller import RateController
 
 DEFAULT_PORT = "/dev/ttyUSB0"
-DEFAULT_BAUD = 460800
+DEFAULT_BAUD = 9600
 MAX_COMMAND_BYTES = 64
 MAX_PENDING_BYTES = 256
 
